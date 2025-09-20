@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+body {
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 255, 255, 0.15),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(255, 255, 255, 0.2),
+      transparent 60%
+    ),
+    #002303;
+  height: auto;
+}
+header {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 90px 0px 90px;
+}
+header a {
+  text-decoration: none;
+  font-size: 16px;
+}
+header ul {
+  display: flex;
+  gap: 60px;
+  margin-right: 60px;
+}
+header ul li {
+  list-style: none;
+}
+header ul li a {
+  text-decoration: none;
+}
+header .notif {
+  display: flex;
+  gap: 20px;
+}
+header .notif i {
+  font-size: 17px;
+  cursor: pointer;
+}
+.landingpage {
+  width: 100%;
+  display: flex;
+  padding: 30px 90px 0px 90px;
+}
+.landingpage .data {
+  width: 50%;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.landingpage .data h1 {
+  font-size: 60px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.landingpage .data p {
+  font-size: 17px;
+  color: rgb(231, 229, 229);
+}
+.landingpage .data button {
+  width: 130px;
+  padding: 12px;
+  color: black;
+  background-color: sandybrown;
+  border: none;
+  border-radius: 40px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.landingpage .price {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  border-radius: 50%;
+  background-color: #04321f;
+  position: absolute;
+  left: 47%;
+  top: 40%;
+  border: 1px solid white;
+}
+.landingpage .price p {
+  font-size: 23px;
+}
+.landingpage .display {
+  width: 38%;
+  height: 460px;
+  background-color: white;
+  border-top-left-radius: 46%;
+  border-top-right-radius: 46%;
+  margin-top: 36px;
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.servicemethod {
+  width: 100%;
+  height: 180px;
+  background-color: #04321f;
+  padding: 40px 90px 0px 90px;
+  display: flex;
+}
+.servicemethod .features {
+  width: 350px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-right: 1px solid rgb(138, 136, 136);
+  padding: 10px;
+}
+.servicemethod .features .feature {
+  padding: 10px;
+  color: rgb(197, 195, 195);
+}
+.servicemethod .features .feature i {
+  color: rgb(201, 199, 199);
+  font-size: 26px;
+}
+.servicemethod .features .details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.servicemethod .features .details h4 {
+  color: rgb(217, 215, 215);
+}
+.servicemethod .features .details p {
+  color: rgb(217, 215, 215);
+}
+.servicemethod #service {
+  border-right: none;
+}
